@@ -43,12 +43,13 @@ A full-stack **E-Commerce application** built with **React** and **Spring Boot**
 
 ## 🔹 Project Folder Structure
 
+```
 E-Commerce-Project/
 │
 ├── backend/ # Spring Boot backend
 │ ├── src/main/java/
 │ ├── src/main/resources/
-│ ├── pom.xml
+│ └── pom.xml
 │
 ├── frontend/ # React frontend
 │ ├── public/
@@ -57,10 +58,11 @@ E-Commerce-Project/
 │ │ ├── pages/
 │ │ ├── Router/
 │ │ ├── picture/
-│ │ ├── comp_css/
-│ ├── package.json
+│ │ └── comp_css/
+│ └── package.json
 │
 └── README.md
+```
 
 
 ---
@@ -133,7 +135,7 @@ GitHub Profile
 
 Email: srinion@gmail.com
 
-LinkedIn: https://www.linkedin.com/in/yourlinkedin
+LinkedIn: [https://www.linkedin.com/in/yourlinkedin](https://www.linkedin.com/in/srinivasan-govindaraj-2a268a52/)
 
 ⭐ If you like this project, please give it a star on GitHub!
 
