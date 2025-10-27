@@ -1,0 +1,42 @@
+# ========================
+# Node / React (frontend)
+# ========================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ========================
+# Java / Spring Boot (backend)
+# ========================
+backend/target/
+backend/*.log
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/.mvn/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/!.gitignore
+
+# ========================
+# Logs / OS files
+# ========================
+*.log
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDE files
+# ========================
+.vscode/
+.eclipse/
+*.iml
+
+# ========================
+# Misc
+# ========================
+*.swp
